@@ -1,0 +1,6 @@
+{
+  "name": "تواصل",
+  "description": "شاشة تسجيل دخول وتحقق من رقم الهاتف بتصميم أنيق على نمط واتساب باللغة العربية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,166 @@
+<resources>
+    <string name="app_name">تواصل</string>
+
+    <!-- Navigation & Common -->
+    <string name="cd_back">رجوع</string>
+    <string name="cd_more_options">خيارات إضافية</string>
+    <string name="cd_welcome_illustration">رسم توضيحي للتواصل الآمن</string>
+    <string name="cd_country_dropdown">اختيار الدولة</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_profile_avatar">صورة الملف الشخصي</string>
+    <string name="cd_add_photo">إضافة صورة شخصية</string>
+    <string name="cd_camera">الكاميرا</string>
+    <string name="cd_new_chat">محادثة جديدة</string>
+    <string name="cd_send">إرسال</string>
+    <string name="cd_voice_note">رسالة صوتية</string>
+    <string name="cd_attach">إرفاق</string>
+    <string name="cd_emoji">رموز تعبيرية</string>
+    <string name="cd_video_call">مكالمة فيديو</string>
+    <string name="cd_voice_call">مكالمة صوتية</string>
+    <string name="cd_qr_code">رمز QR</string>
+    <string name="cd_edit_profile">تعديل الملف الشخصي</string>
+
+    <!-- Menu Options -->
+    <string name="menu_help">مساعدة</string>
+    <string name="menu_dark_mode">الوضع الليلي</string>
+    <string name="menu_light_mode">الوضع النهاري</string>
+    <string name="menu_link_device">ربط جهاز مصاحب</string>
+    <string name="menu_settings">الإعدادات</string>
+    <string name="menu_new_group">مجموعة جديدة</string>
+    <string name="menu_clear_chat">مسح الدردشة</string>
+
+    <!-- Screen 1: Welcome / Add Account -->
+    <string name="welcome_title">إضافة حساب</string>
+    <string name="welcome_subtitle_prefix">اقرأ </string>
+    <string name="welcome_privacy_policy">سياسات الخصوصية</string>
+    <string name="welcome_subtitle_middle"> المتبعة لدينا. اضغط على \"الموافقة والمتابعة\" لقبول </string>
+    <string name="welcome_terms_of_service">شروط الخدمة</string>
+    <string name="welcome_subtitle_suffix"> لدينا.</string>
+    <string name="agree_and_continue">الموافقة والمتابعة</string>
+
+    <!-- Screen 2: Enter Phone Number -->
+    <string name="phone_title">أدخل رقم هاتفك</string>
+    <string name="phone_subtitle_prefix">سيتحقق التطبيق من حسابك وقد يرسل رسائل SMS متعلقة بالحساب. </string>
+    <string name="learn_more">معرفة المزيد</string>
+    <string name="phone_hint">رقم الهاتف</string>
+    <string name="next_button">التالي</string>
+    <string name="choose_country_title">اختر دولة</string>
+    <string name="search_country_hint">ابحث عن دولة أو رمز الاتصال</string>
+    <string name="invalid_country_code">رمز دولة غير صالح</string>
+
+    <!-- Confirmation Dialog -->
+    <string name="confirm_phone_question">هل هذا الرقم صحيح؟</string>
+    <string name="confirm_phone_edit">تعديل</string>
+    <string name="confirm_phone_ok">موافق</string>
+    <string name="phone_error_too_short">رقم الهاتف المدخل قصير جداً لبلدك.</string>
+
+    <!-- Screen 3: OTP Verification -->
+    <string name="verify_title">التحقق من رقمك</string>
+    <string name="verify_subtitle_prefix">في انتظار اكتشاف رسالة SMS المرسلة تلقائياً إلى </string>
+    <string name="wrong_number">رقم خاطئ؟</string>
+    <string name="enter_6_digit_code">أدخل الرمز المكون من 6 أرقام</string>
+    <string name="resend_sms">إعادة إرسال الرسالة</string>
+    <string name="demo_code_hint">رمز التجربة السريع: 123456</string>
+    <string name="fill_demo_code">تعبئة تلقائية</string>
+    <string name="verifying_code">جارٍ التحقق من الرمز…</string>
+    <string name="invalid_otp_error">الرمز غير صحيح، يرجى إدخال 6 أرقام</string>
+
+    <!-- Screen 4: Profile Setup -->
+    <string name="profile_setup_title">معلومات الحساب</string>
+    <string name="profile_setup_subtitle">يرجى إدخال اسمك وإضافة صورة اختيارية لملفك الشخصي</string>
+    <string name="profile_name_hint">اكتب اسمك هنا</string>
+    <string name="profile_skip">تخطي</string>
+    <string name="profile_finish">فتح المراسلة</string>
+
+    <!-- Messaging Home (Chats / Updates / Communities / Calls) -->
+    <string name="tab_chats">الدردشات</string>
+    <string name="tab_updates">التحديثات</string>
+    <string name="tab_communities">المجتمعات</string>
+    <string name="tab_calls">المكالمات</string>
+    <string name="search_chats_hint">ابحث في الدردشات أو جهات الاتصال…</string>
+    <string name="empty_chats_title">مرحباً بك في حسابك الجديد</string>
+    <string name="empty_chats_subtitle">هذا حسابك الشخصي الفارغ. لا توجد محادثات بعد — ابدأ أول محادثة مع أصدقائك الآن.</string>
+    <string name="start_new_chat">بدء محادثة جديدة</string>
+    <string name="no_search_results">لا توجد نتائج مطابقة لبحثك</string>
+    <string name="new_chat_sheet_title">محادثة جديدة</string>
+    <string name="contact_name_hint">اسم جهة الاتصال</string>
+    <string name="contact_phone_hint">رقم الهاتف (مثال: +213 555 000 111)</string>
+    <string name="create_chat_button">بدء الدردشة</string>
+    <string name="my_status_title">حالتي</string>
+    <string name="add_status_hint">اضغط لإضافة تحديث حالة</string>
+    <string name="post_status_title">نشر حالة جديدة</string>
+    <string name="status_text_hint">اكتب حالتك هنا…</string>
+    <string name="publish">نشر</string>
+    <string name="empty_updates_subtitle">شارك لحظاتك اليومية مع جهات اتصالك لمدة 24 ساعة.</string>
+    <string name="empty_communities_title">ابقَ على تواصل مع مجتمعاتك</string>
+    <string name="empty_communities_subtitle">المجتمعات تجمع الأعضاء في مجموعات منظمة حسب الاهتمامات أو العمل.</string>
+    <string name="empty_calls_title">لا توجد مكالمات حديثة</string>
+    <string name="empty_calls_subtitle">ستظهر هنا المكالمات الصوتية ومكالمات الفيديو التي تجريها مع جهات اتصالك.</string>
+
+    <!-- Chat Detail Screen -->
+    <string name="today_label">اليوم</string>
+    <string name="encryption_notice">الرسائل والمكالمات مشفرة تماماً بين الطرفين. ولا يمكن لأي جهة خارج هذه الدردشة قراءتها أو الاستماع إليها. </string>
+    <string name="message_input_hint">مراسلة</string>
+    <string name="empty_conversation_hint">أرسل أول رسالة لبدء المحادثة</string>
+    <string name="voice_call_logged">مكالمة صوتية صادرة</string>
+    <string name="video_call_logged">مكالمة فيديو صادرة</string>
+
+    <!-- Account & Settings Screen (Matching Images 2, 3, 4) -->
+    <string name="default_user_name">مستخدم تواصل</string>
+    <string name="default_status_note">متاح الآن على تواصل</string>
+    <string name="protect_account_title">حماية حسابك</string>
+    <string name="protect_account_body">سجّل الدخول ببيانات الوجه أو بصمة الإصبع أو بقفل الشاشة. </string>
+    <string name="create_passkey">إنشاء مفتاح مرور</string>
+    <string name="passkey_active">مفتاح المرور مفعّل لحماية حسابك</string>
+    <string name="settings_account">الحساب</string>
+    <string name="settings_account_sub">إشعارات الأمان، تغيير الرقم</string>
+    <string name="settings_privacy">الخصوصية</string>
+    <string name="settings_privacy_sub">الحسابات المحظورة، الرسائل ذاتية الاختفاء</string>
+    <string name="settings_lists">القوائم</string>
+    <string name="settings_lists_sub">إدارة الأشخاص والمجموعات</string>
+    <string name="settings_chats">الدردشات</string>
+    <string name="settings_chats_sub">سجل الدردشة، نسخة احتياطية</string>
+    <string name="settings_appearance">الشكل</string>
+    <string name="settings_appearance_sub">سمة الدردشة، الوضع الليلي والنهاري</string>
+    <string name="settings_events">المناسبات</string>
+    <string name="settings_events_sub">عرض المناسبات وإدارتها</string>
+    <string name="badge_new">جديد</string>
+    <string name="settings_notifications">الإشعارات</string>
+    <string name="settings_notifications_sub">نغمات الرسالة والمجموعة والمكالمة</string>
+    <string name="settings_storage">التخزين والبيانات</string>
+    <string name="settings_storage_sub">استعمال الشبكة، التنزيل التلقائي</string>
+    <string name="settings_parental">عناصر التحكم والأمان</string>
+    <string name="settings_parental_sub">إعدادات الخصوصية والأمان</string>
+    <string name="settings_accessibility">الوصول</string>
+    <string name="settings_accessibility_sub">زيادة التباين، الرسوم المتحركة</string>
+    <string name="settings_language">لغة التطبيق</string>
+    <string name="settings_language_sub">العربية (لغة الجهاز)</string>
+    <string name="settings_help">المساعدة والملاحظات</string>
+    <string name="settings_help_sub">مركز المساعدة، اتصل بنا، سياسة الخصوصية</string>
+    <string name="settings_invite">دعوة صديق</string>
+    <string name="settings_logout">تبديل الحساب أو تسجيل الخروج</string>
+    <string name="settings_logout_sub">فتح حساب برقم هاتف آخر</string>
+
+    <!-- Edit Profile & Account Switcher -->
+    <string name="edit_profile_title">تعديل الملف الشخصي</string>
+    <string name="status_note_hint">الحالة أو النبذة</string>
+    <string name="save">حفظ</string>
+    <string name="switch_account_title">الحسابات المسجلة</string>
+    <string name="add_another_account">إضافة حساب برقم آخر</string>
+    <string name="my_qr_title">رمز QR الخاص بحسابي</string>
+    <string name="my_qr_subtitle">امسح هذا الرمز لإضافة رقمك وبدء الدردشة مباشرة</string>
+
+    <!-- Sheets & Dialogs Content -->
+    <string name="privacy_sheet_title">سياسات الخصوصية</string>
+    <string name="privacy_sheet_body">نحن نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية. جميع رسائلك ومكالماتك محمية بالتشفير التام بين الطرفين، ولا نشارك رقم هاتفك مع جهات خارجية دون موافقتك الصريحة.</string>
+    <string name="terms_sheet_title">شروط الخدمة</string>
+    <string name="terms_sheet_body">باستخدامك للتطبيق، فإنك توافق على الالتزام بسياسات الاستخدام الآمن، وعدم استخدام المنصة لإرسال محتوى غير مرغوب فيه أو مخالفة القوانين المحلية والدولية.</string>
+    <string name="learn_more_title">التحقق عبر رسائل SMS</string>
+    <string name="learn_more_body">تساعد خطوة التحقق برقم الهاتف على تأمين حسابك ومنع الوصول غير المصرح به. قد تطبق شركة الاتصالات رسوماً قياسية على رسائل SMS حسب باقتك.</string>
+    <string name="help_dialog_title">مركز المساعدة</string>
+    <string name="help_dialog_body">• تأكد من اختيار دولتك الصحيحة من القائمة.\n• أدخل رقم هاتفك دون أصفار زائدة في البداية.\n• بعد التحقق برمز 6 أرقام يفتح حسابك الشخصي مباشرة للبدء في المراسلة.</string>
+    <string name="link_device_title">ربط كجهاز مصاحب</string>
+    <string name="link_device_body">افتح التطبيق على هاتفك الأساسي، واذهب إلى الإعدادات ← الأجهزة المرتبطة ← ربط جهاز، ثم امسح رمز QR لإضافة هذا الهاتف.</string>
+    <string name="close">إغلاق</string>
+</resources>
